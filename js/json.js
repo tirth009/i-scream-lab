@@ -4,7 +4,8 @@ const section = document.querySelector("section");
 
 // STEP 3a: Create the async populate() function
 async function populate() {
-    const requestURL = "../i-scream.json";  // points to json file
+    const requestURL = "js/i-scream.json";
+  // points to json file
     const request = new Request(requestURL);
 
     const response = await fetch(request);
